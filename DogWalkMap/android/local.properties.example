@@ -1,0 +1,10 @@
+# Copy to local.properties (Android Studio creates sdk.dir for you).
+# local.properties is git-ignored - never commit your keys.
+sdk.dir=/home/YOU/Android/Sdk
+MAPS_API_KEY=YOUR_GOOGLE_MAPS_ANDROID_API_KEY
+
+# Release signing (used by ./gradlew bundleRelease). Optional until you publish.
+RELEASE_STORE_FILE=/home/YOU/keys/dogwalkmap-upload.jks
+RELEASE_STORE_PASSWORD=change-me
+RELEASE_KEY_ALIAS=upload
+RELEASE_KEY_PASSWORD=change-me
